@@ -1,0 +1,74 @@
+---
+title: "About Me"
+toc: false
+---
+
+```{=html}
+<div class="personal-photo-container">
+  <figure class="personal-polaroid">
+    <img src="pictures/parsaonturtle.JPEG" alt="Parsa on a Turtle">
+    <figcaption>A rare observation outside the training dataset.</figcaption>
+  </figure>
+</div>
+```
+
+## A Little About Me
+
+I'm currently a senior at UCLA studying Statistics and Data
+Science with a minor in Digital Humanities. My academic
+journey began at De Anza College, where I studied mathematics
+before transferring to UCLA.
+
+Growing up in a Japanese and Persian household exposed me
+to different cultures, perspectives, and ways of thinking.
+This background has shaped my curiosity about people and
+the world around me.
+
+## What Drives My Curiosity
+
+What I enjoy most about data science is the opportunity to
+explore questions that don't necessarily have obvious answers.
+I'm particularly interested in understanding why patterns
+emerge, how people make decisions, and how statistical
+methods can help explain everyday phenomena.
+
+One of my favorite aspects of working with data is finding
+connections between my technical interests and the things
+I'm naturally curious about, whether that's emerging food
+trends, consumer behavior, or education.
+
+## Beyond Data Science
+
+Outside of academics, I have a handful of interests that
+keep me busy.
+
+### Longboarding
+
+Longboarding is one of my favorite ways to get outside,
+explore new places, and take a break from staring at a screen.
+
+### Fragrances
+
+I'm a fragrance enthusiast who enjoys collecting and
+discovering different scents. I find the creativity,
+composition, and individuality behind fragrances fascinating.
+
+
+### Pickleball
+
+I enjoy playing pickleball, whether it's a casual game
+with friends or an opportunity to get a little competitive.
+
+## Let's Connect
+
+I'm always interested in meeting new people, exchanging
+ideas, and learning something new.
+
+```{=html}
+<a href="https://www.linkedin.com/in/parsavetry/"
+   class="btn btn-outline-primary btn-lg"
+   target="_blank"
+   rel="noopener noreferrer">
+  <i class="bi bi-linkedin"></i> Connect on LinkedIn
+</a>
+```

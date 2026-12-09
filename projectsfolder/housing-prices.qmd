@@ -1,0 +1,34 @@
+---
+title: "Housing Price Prediction"
+description: "Predicting residential property values using statistical modeling and machine learning."
+image: housing-prices-thumbnail.jpg
+categories: [R, Machine Learning, Regression]
+toc: true
+---
+
+## 
+
+## Overview
+
+This project focuses on predicting residential housing prices as part of a Kaggle competition. I developed and evaluated multiple linear regression models, applying statistical diagnostics, variable transformations, and feature selection to improve predictive performance.
+
+## Key Results
+
+-   Top 60 placement in the Kaggle competition
+-   Final model adjusted R²: 0.757
+-   Improved model fit through logarithmic transformations and statistical model selection
+
+## Technologies Used
+
+R, dplyr, car, leaps, Multiple Linear Regression, ANOVA, Box-Cox Transformations, Regression Diagnostics
+
+------------------------------------------------------------------------
+
+```{=html}
+<a href="https://github.com/parsavetry/Predicting-Housing-Prices"
+   class="btn btn-outline-primary btn-lg"
+   target="_blank"
+   rel="noopener noreferrer">
+  <i class="bi bi-github"></i> View GitHub Repository
+</a>
+```

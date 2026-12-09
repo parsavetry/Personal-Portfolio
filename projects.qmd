@@ -1,0 +1,30 @@
+---
+title: "Projects"
+listing:
+  contents: "projectsfolder/*.qmd"
+  type: grid
+  grid-columns: 2
+  grid-item-border: true
+  fields: [image, title, description, categories]
+  sort: "title asc"
+  categories: false
+  filter-ui: false
+  sort-ui: false
+toc: false
+page-layout: full
+---
+
+
+A collection of my projects exploring real-world problems through data science, machine learning, and statistical analysis.
+
+
+
+```{=html}
+<a href="about.html" class="next-page-button">
+  <div>
+    <span class="next-page-label">UP NEXT</span>
+    <span class="next-page-title">Get to Know Me</span>
+  </div>
+  <span class="next-page-arrow">→</span>
+</a>
+```

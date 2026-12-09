@@ -1,0 +1,37 @@
+---
+title: "Geo School"
+description: "Exploring geographic patterns and educational characteristics across over 90,000 public schools in the United States."
+image: geo-school-thumbnail.jpg
+categories: [Tableau, OpenRefine, Data Visualization]
+toc: true
+---
+
+## 
+
+## Overview
+
+Geo School is a collaborative digital humanities project that explores geographic and educational characteristics of over 90,000 public schools across the United States using data from the National Center for Education Statistics.
+
+As the team's Data Specialist, I contributed to data cleaning, exploratory data analysis, and the development of interactive visualizations.
+
+## Key Contributions
+
+-   Processed and analyzed data from over 90,000 public schools.
+-   Cleaned and standardized educational data using OpenRefine.
+-   Created visualizations exploring school enrollment, geographic distribution, and locale classifications.
+-   Collaborated on the development of a public-facing educational data analysis website.
+
+## Technologies Used
+
+Tableau, OpenRefine, Google Sheets, Data Cleaning, Exploratory Data Analysis, Data Visualization
+
+------------------------------------------------------------------------
+
+```{=html}
+<a href="https://geoschool.humspace.ucla.edu/"
+   class="btn btn-outline-primary btn-lg"
+   target="_blank"
+   rel="noopener noreferrer">
+  <i class="bi bi-globe"></i> View Project Website
+</a>
+```

@@ -1,0 +1,80 @@
+---
+title: "Parsa Vetry"
+about:
+  id: hero-heading
+  template: jolla
+  image: pictures/bruinidpic.jpg
+  links:
+    - icon: file-earmark-pdf
+      text: Resume
+      href: Parsa_Vetry_Resume_2026.pdf
+    - icon: github
+      text: Github
+      href: https://github.com/parsavetry
+    - icon: linkedin
+      text: Linkedin
+      href: https://www.linkedin.com/in/parsavetry/
+    - icon: envelope
+      text: Email
+      href: mailto:parsavetry@gmail.com
+      
+---
+
+:::{#hero-heading}
+
+I'm a Statistics and Data Science student at UCLA, 
+minoring in Digital Humanities. I'm interested in 
+machine learning, predictive modeling, and using data 
+to better understand real-world problems.
+
+I enjoy exploring the intersection of statistics, 
+technology, and human behavior through hands-on 
+projects and research.
+
+I am currently seeking full-time and internship 
+opportunities in data science, analytics, and consulting.
+
+:::
+
+## Education
+
+### University of California, Los Angeles
+
+**B.S. in Statistics and Data Science**
+
+Minor in Digital Humanities
+
+September 2025 – June 2027 (Expected)
+
+GPA: 3.84 / 4.00
+
+### De Anza College
+
+**A.S. in Mathematics**
+
+July 2023 – June 2025
+
+GPA: 4.00 / 4.00 | Summa Cum Laude
+
+
+## Technical Skills
+
+**Programming:** Python, R, SQL, C++
+
+**Data Science:** Machine Learning, Statistical Modeling, 
+Predictive Analytics, Data Visualization
+
+**Tools:** Tableau, Excel, Git, OpenRefine, Quarto
+
+
+```{=html}
+<a href="projects.html" class="next-page-button">
+  <div>
+    <span class="next-page-label">UP NEXT</span>
+    <span class="next-page-title">Explore My Projects</span>
+  </div>
+  <span class="next-page-arrow">→</span>
+</a>
+```
+
+

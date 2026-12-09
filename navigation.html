@@ -1,0 +1,26 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const button = document.querySelector(".next-page-button");
+
+  if (!button) return;
+
+  function checkScroll() {
+    const distanceFromBottom =
+      document.documentElement.scrollHeight -
+      window.scrollY -
+      window.innerHeight;
+
+    if (distanceFromBottom < 200) {
+      button.classList.add("visible");
+    } else {
+      button.classList.remove("visible");
+    }
+  }
+
+  window.addEventListener("scroll", checkScroll, { passive: true });
+  window.addEventListener("resize", checkScroll);
+  checkScroll();
+
+});
+</script>

@@ -1,0 +1,37 @@
+---
+title: "What Matters to Diners?"
+description: "Investigating how food, service, waiting time, and price influence customer ratings across different restaurant types."
+image: restaurant-reviews-thumbnail.jpg
+categories: [Statistical Modeling, Text Analysis, Data Science]
+toc: true
+---
+
+## 
+
+::: callout-note
+## Research in Progress
+
+This project is currently under development. Full findings, visualizations, and research materials will be added upon completion.
+:::
+
+## Overview
+
+This research project examines how different aspects of the dining experience relate to customer satisfaction. Using the Yelp Open Dataset, we investigate how food, service, waiting time, and price are associated with customer ratings across different restaurant types.
+
+## Research Questions
+
+-   Do rating distributions differ across restaurant types?
+-   How are food, service, waiting time, and price associated with customer ratings?
+-   Do these associations vary across restaurant types?
+
+## Methodology
+
+Exploratory Data Analysis, Text Analysis, Sentiment Analysis, Statistical Modeling
+
+------------------------------------------------------------------------
+
+```{=html}
+<span class="btn btn-outline-secondary btn-lg disabled">
+  <i class="bi bi-hourglass-split"></i> Research in Progress
+</span>
+```

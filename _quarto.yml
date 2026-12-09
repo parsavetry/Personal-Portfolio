@@ -1,0 +1,35 @@
+project:
+  type: website
+  resources:
+    - resume.pdf
+
+website:
+  title: "Parsa Vetry"
+  page-footer:
+    left: "© 2026 Parsa Vetry"
+    center: "Built with Quarto"
+    right:
+      - icon: github
+        href: https://github.com/parsavetry
+      - icon: linkedin
+        href: https://www.linkedin.com/in/parsavetry/
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: about.qmd
+        text: About Me
+
+format:
+  html:
+    theme:
+      - minty
+      - brand
+    css: styles.css
+    toc: true
+    include-after-body: navigation.html
+
+
+
