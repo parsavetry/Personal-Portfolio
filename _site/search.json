@@ -1,0 +1,163 @@
+[
+  {
+    "objectID": "projectsfolder/restaurant-reviews.html",
+    "href": "projectsfolder/restaurant-reviews.html",
+    "title": "What Matters to Diners?",
+    "section": "",
+    "text": "Research in Progress\n\n\n\nThis project is currently under development. Full findings, visualizations, and research materials will be added upon completion."
+  },
+  {
+    "objectID": "projectsfolder/restaurant-reviews.html#section",
+    "href": "projectsfolder/restaurant-reviews.html#section",
+    "title": "What Matters to Diners?",
+    "section": "",
+    "text": "Research in Progress\n\n\n\nThis project is currently under development. Full findings, visualizations, and research materials will be added upon completion."
+  },
+  {
+    "objectID": "projectsfolder/restaurant-reviews.html#overview",
+    "href": "projectsfolder/restaurant-reviews.html#overview",
+    "title": "What Matters to Diners?",
+    "section": "Overview",
+    "text": "Overview\nThis research project examines how different aspects of the dining experience relate to customer satisfaction. Using the Yelp Open Dataset, we investigate how food, service, waiting time, and price are associated with customer ratings across different restaurant types."
+  },
+  {
+    "objectID": "projectsfolder/restaurant-reviews.html#research-questions",
+    "href": "projectsfolder/restaurant-reviews.html#research-questions",
+    "title": "What Matters to Diners?",
+    "section": "Research Questions",
+    "text": "Research Questions\n\nDo rating distributions differ across restaurant types?\nHow are food, service, waiting time, and price associated with customer ratings?\nDo these associations vary across restaurant types?"
+  },
+  {
+    "objectID": "projectsfolder/restaurant-reviews.html#methodology",
+    "href": "projectsfolder/restaurant-reviews.html#methodology",
+    "title": "What Matters to Diners?",
+    "section": "Methodology",
+    "text": "Methodology\nExploratory Data Analysis, Text Analysis, Sentiment Analysis, Statistical Modeling\n\n\n   Research in Progress"
+  },
+  {
+    "objectID": "projectsfolder/geo-school.html#overview",
+    "href": "projectsfolder/geo-school.html#overview",
+    "title": "Geo School",
+    "section": "Overview",
+    "text": "Overview\nGeo School is a collaborative digital humanities project that explores geographic and educational characteristics of over 90,000 public schools across the United States using data from the National Center for Education Statistics.\nAs the team’s Data Specialist, I contributed to data cleaning, exploratory data analysis, and the development of interactive visualizations."
+  },
+  {
+    "objectID": "projectsfolder/geo-school.html#key-contributions",
+    "href": "projectsfolder/geo-school.html#key-contributions",
+    "title": "Geo School",
+    "section": "Key Contributions",
+    "text": "Key Contributions\n\nProcessed and analyzed data from over 90,000 public schools.\nCleaned and standardized educational data using OpenRefine.\nCreated visualizations exploring school enrollment, geographic distribution, and locale classifications.\nCollaborated on the development of a public-facing educational data analysis website."
+  },
+  {
+    "objectID": "projectsfolder/geo-school.html#technologies-used",
+    "href": "projectsfolder/geo-school.html#technologies-used",
+    "title": "Geo School",
+    "section": "Technologies Used",
+    "text": "Technologies Used\nTableau, OpenRefine, Google Sheets, Data Cleaning, Exploratory Data Analysis, Data Visualization\n\n\n   View Project Website"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A collection of my projects exploring real-world problems through data science, machine learning, and statistical analysis.\n\n  \n    UP NEXT\n    Get to Know Me\n  \n  →\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFood Trend Forecasting\n\n\n\nR\n\n\nMachine Learning\n\n\nPredictive Modeling\n\n\n\nPredicting emerging food trends using historical Google Trends data and machine learning.\n\n\n\n\n\n\n\n\n\n\n\n\n\nGeo School\n\n\n\nTableau\n\n\nOpenRefine\n\n\nData Visualization\n\n\n\nExploring geographic patterns and educational characteristics across over 90,000 public schools in the United States.\n\n\n\n\n\n\n\n\n\n\n\n\n\nHousing Price Prediction\n\n\n\nR\n\n\nMachine Learning\n\n\nRegression\n\n\n\nPredicting residential property values using statistical modeling and machine learning.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Matters to Diners?\n\n\n\nStatistical Modeling\n\n\nText Analysis\n\n\nData Science\n\n\n\nInvestigating how food, service, waiting time, and price influence customer ratings across different restaurant types.\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "A rare observation outside the training dataset."
+  },
+  {
+    "objectID": "about.html#a-little-about-me",
+    "href": "about.html#a-little-about-me",
+    "title": "About Me",
+    "section": "A Little About Me",
+    "text": "A Little About Me\nI’m currently a senior at UCLA studying Statistics and Data Science with a minor in Digital Humanities. My academic journey began at De Anza College, where I studied mathematics before transferring to UCLA.\nGrowing up in a Japanese and Persian household exposed me to different cultures, perspectives, and ways of thinking. This background has shaped my curiosity about people and the world around me."
+  },
+  {
+    "objectID": "about.html#what-drives-my-curiosity",
+    "href": "about.html#what-drives-my-curiosity",
+    "title": "About Me",
+    "section": "What Drives My Curiosity",
+    "text": "What Drives My Curiosity\nWhat I enjoy most about data science is the opportunity to explore questions that don’t necessarily have obvious answers. I’m particularly interested in understanding why patterns emerge, how people make decisions, and how statistical methods can help explain everyday phenomena.\nOne of my favorite aspects of working with data is finding connections between my technical interests and the things I’m naturally curious about, whether that’s emerging food trends, consumer behavior, or education."
+  },
+  {
+    "objectID": "about.html#beyond-data-science",
+    "href": "about.html#beyond-data-science",
+    "title": "About Me",
+    "section": "Beyond Data Science",
+    "text": "Beyond Data Science\nOutside of academics, I have a handful of interests that keep me busy.\n\nLongboarding\nLongboarding is one of my favorite ways to get outside, explore new places, and take a break from staring at a screen.\n\n\nFragrances\nI’m a fragrance enthusiast who enjoys collecting and discovering different scents. I find the creativity, composition, and individuality behind fragrances fascinating.\n\n\nPickleball\nI enjoy playing pickleball, whether it’s a casual game with friends or an opportunity to get a little competitive."
+  },
+  {
+    "objectID": "about.html#lets-connect",
+    "href": "about.html#lets-connect",
+    "title": "About Me",
+    "section": "Let’s Connect",
+    "text": "Let’s Connect\nI’m always interested in meeting new people, exchanging ideas, and learning something new.\n\n   Connect on LinkedIn"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Parsa Vetry",
+    "section": "",
+    "text": "I’m a Statistics and Data Science student at UCLA, minoring in Digital Humanities. I’m interested in machine learning, predictive modeling, and using data to better understand real-world problems.\nI enjoy exploring the intersection of statistics, technology, and human behavior through hands-on projects and research.\nI am currently seeking full-time and internship opportunities in data science, analytics, and consulting.\n \n  \n   \n  \n    \n     Resume\n  \n  \n    \n     Github\n  \n  \n    \n     Linkedin\n  \n  \n    \n     Email"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Parsa Vetry",
+    "section": "Education",
+    "text": "Education\n\nUniversity of California, Los Angeles\nB.S. in Statistics and Data Science\nMinor in Digital Humanities\nSeptember 2025 – June 2027 (Expected)\nGPA: 3.84 / 4.00\n\n\nDe Anza College\nA.S. in Mathematics\nJuly 2023 – June 2025\nGPA: 4.00 / 4.00 | Summa Cum Laude"
+  },
+  {
+    "objectID": "index.html#technical-skills",
+    "href": "index.html#technical-skills",
+    "title": "Parsa Vetry",
+    "section": "Technical Skills",
+    "text": "Technical Skills\nProgramming: Python, R, SQL, C++\nData Science: Machine Learning, Statistical Modeling, Predictive Analytics, Data Visualization\nTools: Tableau, Excel, Git, OpenRefine, Quarto\n\n  \n    UP NEXT\n    Explore My Projects\n  \n  →"
+  },
+  {
+    "objectID": "projectsfolder/food-trends.html#overview",
+    "href": "projectsfolder/food-trends.html#overview",
+    "title": "Food Trend Forecasting",
+    "section": "Overview",
+    "text": "Overview\nThis project investigates whether historical Google search interest can be used to predict emerging food trends in the United States. Using monthly Google Trends data, I developed machine learning models to forecast future popularity and identify food trends with growth potential."
+  },
+  {
+    "objectID": "projectsfolder/food-trends.html#key-results",
+    "href": "projectsfolder/food-trends.html#key-results",
+    "title": "Food Trend Forecasting",
+    "section": "Key Results",
+    "text": "Key Results\n\nRegression Test R²: 0.704\nClassification AUC: 0.861\nClassification Accuracy: 75.7%"
+  },
+  {
+    "objectID": "projectsfolder/food-trends.html#technologies-used",
+    "href": "projectsfolder/food-trends.html#technologies-used",
+    "title": "Food Trend Forecasting",
+    "section": "Technologies Used",
+    "text": "Technologies Used\nR, Google Trends, Random Forest, XGBoost, Time-Series Analysis\n\n\n   View GitHub Repository"
+  },
+  {
+    "objectID": "projectsfolder/housing-prices.html#overview",
+    "href": "projectsfolder/housing-prices.html#overview",
+    "title": "Housing Price Prediction",
+    "section": "Overview",
+    "text": "Overview\nThis project focuses on predicting residential housing prices as part of a Kaggle competition. I developed and evaluated multiple linear regression models, applying statistical diagnostics, variable transformations, and feature selection to improve predictive performance."
+  },
+  {
+    "objectID": "projectsfolder/housing-prices.html#key-results",
+    "href": "projectsfolder/housing-prices.html#key-results",
+    "title": "Housing Price Prediction",
+    "section": "Key Results",
+    "text": "Key Results\n\nTop 60 placement in the Kaggle competition\nFinal model adjusted R²: 0.757\nImproved model fit through logarithmic transformations and statistical model selection"
+  },
+  {
+    "objectID": "projectsfolder/housing-prices.html#technologies-used",
+    "href": "projectsfolder/housing-prices.html#technologies-used",
+    "title": "Housing Price Prediction",
+    "section": "Technologies Used",
+    "text": "Technologies Used\nR, dplyr, car, leaps, Multiple Linear Regression, ANOVA, Box-Cox Transformations, Regression Diagnostics\n\n\n   View GitHub Repository"
+  }
+]
